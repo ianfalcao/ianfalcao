@@ -1,21 +1,77 @@
-# 💫 About Me:
-Hi, I'm Ian Falcão! 👋
+<div align="center">
 
-🎓 Computer Science student  
-🔐 Focused on Cybersecurity, with interests in Red Teaming & Blue Team  
-⚔️ Developing practical skills in Web Penetration Testing, vulnerability assessment, and exploit techniques  
-💻 Hands-on with ethical hacking, network analysis, and security labs  
-🛡️ Studying Blue Team, log analysis, threat detection, and defensive security  
-🚀 Building practical skills through labs and hands-on cybersecurity projects
+# IAN FALCÃO
 
+`COMPUTER SCIENCE / CYBERSECURITY / SECURITY RESEARCH`
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ian_falcaoo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ian-falcão) 
+**Understand the system. Question the assumptions. Strengthen the defenses.**
 
-# 💻 Tech Stack:
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ianfalcao&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ianfalcao&theme=dark&hide_border=false)<br/>
+[Portfolio](https://ian-cyber-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ian-falcão/) · [Repositories](https://github.com/ianfalcao?tab=repositories)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+---
+
+### `01 / IDENTITY`
+
+```text
+$ whoami
+
+  Name       : Ian Falcão
+  Location   : Brazil
+  Background : Computer Science
+  Focus      : Cybersecurity
+  Interests  : Offensive & Defensive Security
+  Status     : Learning, building and researching
+```
+
+I'm a Computer Science student developing practical cybersecurity skills through controlled labs, independent research and software projects. My goal is to understand how systems fail, how attacks are detected and how stronger defenses can be built.
+
+### `02 / RESEARCH DOMAINS`
+
+| Domain | Areas of study |
+| :--- | :--- |
+| **OFFSEC** | Web penetration testing, reconnaissance, vulnerability assessment |
+| **DEFSEC** | Log analysis, threat detection, defensive security |
+| **ENGINEERING** | Python, Bash, PowerShell, security automation |
+| **INFRASTRUCTURE** | Linux, networking, security lab environments |
+
+### `03 / PROJECT INDEX`
+
+| Project | Research focus |
+| :--- | :--- |
+| [Odori Machine](https://github.com/ianfalcao/Odori-Machine--Pentest-Lab) | Penetration testing lab |
+| [Explore my repositories](https://github.com/ianfalcao?tab=repositories) | Security experiments, learning projects and development |
+
+I use this GitHub as a record of practical learning, documenting experiments and building tools that turn concepts into hands-on experience.
+
+### `04 / TOOLKIT`
+
+```text
+Scripting       Python · Bash · PowerShell
+Web             HTML · CSS · JavaScript
+Environment     Linux · Git · GitHub
+Deployment      Vercel
+```
+
+### `05 / ACTIVE OBJECTIVES`
+
+- [ ] Deepen my understanding of web application security.
+- [ ] Build and document reproducible cybersecurity labs.
+- [ ] Develop security-oriented automation tools.
+- [ ] Improve threat detection and log analysis skills.
+- [ ] Grow through real-world, authorized security work.
+
+### `06 / OPERATING PRINCIPLES`
+
+> Learn by doing. Document the process. Test with authorization. Share responsibly.
+
+All security testing is intended for authorized environments and educational purposes.
+
+---
+
+<div align="center">
+
+`SESSION ACTIVE — CONTINUOUS LEARNING`
+
+</div>
